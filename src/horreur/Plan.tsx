@@ -3,7 +3,9 @@
 import React, { useMemo } from "react";
 import {
   AbsoluteFill,
+  Freeze,
   Img,
+  OffthreadVideo,
   Sequence,
   interpolate,
   random,
@@ -11,7 +13,6 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { Video } from "@remotion/media";
 import type { Caption } from "@remotion/captions";
 
 export const FPS = 30;
@@ -57,37 +58,33 @@ const ImageAnimee: React.FC<{ src: string; graine: string; duree: number; fixe?:
   );
 };
 
+/** Un clip IA déjà ralenti par outils/preparer_clips.py, et ses images disponibles. */
+export type ClipLent = { src: string; images: number };
+
 /**
- * Un clip IA ralenti pour remplir son plan (jusqu'à 0,6×). S'il reste du temps,
- * on montre d'abord l'image de départ du clip (identique à sa première image),
- * immobile, puis le clip démarre : le passage ne se voit pas.
+ * Un clip IA ralenti à l'avance (30 i/s, images intermédiaires) pour remplir son
+ * plan. S'il reste du temps, on montre d'abord la première image du clip,
+ * figée, puis le clip démarre : le passage ne se voit pas.
+ * OffthreadVideo extrait les images avec ffmpeg, image par image : pas de
+ * décodage par le navigateur, donc pas d'image en mosaïque au rendu.
  */
-const ClipAnime: React.FC<{ media: string; image: string; duree: number; clipSec: number }> = ({
-  media,
-  image,
-  duree,
-  clipSec,
-}) => {
-  const clipImages = clipSec * FPS;
-  const vitesse = Math.min(1, Math.max(0.6, clipImages / duree));
-  const joue = Math.min(duree, Math.floor(clipImages / vitesse));
+const ClipAnime: React.FC<{ clip: ClipLent; duree: number }> = ({ clip, duree }) => {
+  const joue = Math.min(duree, clip.images);
   const attente = duree - joue;
+  const video = (
+    <OffthreadVideo src={staticFile(clip.src)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+  );
   return (
     <AbsoluteFill>
       {attente > 0 && (
         <Sequence durationInFrames={attente} layout="none">
-          <ImageAnimee src={image} graine={image} duree={attente} fixe />
+          <AbsoluteFill>
+            <Freeze frame={0}>{video}</Freeze>
+          </AbsoluteFill>
         </Sequence>
       )}
       <Sequence from={attente} durationInFrames={joue} layout="none">
-        <AbsoluteFill>
-          <Video
-            src={staticFile(media)}
-            playbackRate={vitesse}
-            muted
-            style={{ width: "100%", height: "100%", objectFit: "cover" }}
-          />
-        </AbsoluteFill>
+        <AbsoluteFill>{video}</AbsoluteFill>
       </Sequence>
     </AbsoluteFill>
   );
@@ -98,15 +95,14 @@ const useScintillement = (graine: string, actif: boolean) => {
   const frame = useCurrentFrame();
   if (!actif) return 1;
   const lent = Math.sin(frame / 9 + random(graine) * 6) * 0.03;
-  const saut = random(`${graine}-${Math.floor(frame / 3)}`) < 0.03 ? -0.12 : 0;
+  const saut = random(`${graine}-${Math.floor(frame / 3)}`) < 0.02 ? -0.06 : 0;
   return 1 + lent + saut;
 };
 
 export const VuePlan: React.FC<{
   plan: PlanJson;
-  clipSec: (id: string) => number;
-  imageDepart: (plan: PlanJson) => string;
-}> = ({ plan, clipSec, imageDepart }) => {
+  clipLent: (plan: PlanJson) => ClipLent;
+}> = ({ plan, clipLent }) => {
   const frame = useCurrentFrame();
   const duree = msVersImage(plan.finMs - plan.debutMs) + FONDU;
   const opacite = interpolate(frame, [0, FONDU], [0, 1], { extrapolateRight: "clamp" });
@@ -116,12 +112,7 @@ export const VuePlan: React.FC<{
   return (
     <AbsoluteFill style={{ opacity: opacite, filter: `brightness(${lumiere}) contrast(1.06) saturate(0.85)` }}>
       {estClip ? (
-        <ClipAnime
-          media={plan.media}
-          image={imageDepart(plan)}
-          duree={duree}
-          clipSec={clipSec(plan.media)}
-        />
+        <ClipAnime clip={clipLent(plan)} duree={duree} />
       ) : (
         <ImageAnimee src={plan.media} graine={plan.id} duree={duree} />
       )}
@@ -129,18 +120,17 @@ export const VuePlan: React.FC<{
   );
 };
 
-/** Grain de pellicule qui change à chaque image. */
+/**
+ * Grain de pellicule : 8 images de bruit précalculées (public/grain), une
+ * différente à chaque image de la vidéo. Un filtre SVG recalculé à chaque image
+ * coûtait cher et faisait sortir des images en mosaïque au rendu.
+ */
 export const Grain: React.FC = () => {
   const frame = useCurrentFrame();
+  const n = Math.floor(random(`grain-${frame}`) * 8);
   return (
-    <AbsoluteFill style={{ mixBlendMode: "overlay", opacity: 0.35, pointerEvents: "none" }}>
-      <svg width="100%" height="100%">
-        <filter id="grain">
-          <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves={2} seed={frame % 97} />
-          <feColorMatrix type="saturate" values="0" />
-        </filter>
-        <rect width="100%" height="100%" filter="url(#grain)" />
-      </svg>
+    <AbsoluteFill style={{ mixBlendMode: "overlay", opacity: 0.18, pointerEvents: "none" }}>
+      <Img src={staticFile(`grain/g${n}.png`)} style={{ width: "100%", height: "100%" }} />
     </AbsoluteFill>
   );
 };

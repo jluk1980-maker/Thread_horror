@@ -1,0 +1,46 @@
+{
+ "p03": {
+  "vitesse": 1.0,
+  "images": 181
+ },
+ "p04": {
+  "vitesse": 0.6267,
+  "images": 289
+ },
+ "p10": {
+  "vitesse": 0.6,
+  "images": 397
+ },
+ "p42": {
+  "vitesse": 0.8062,
+  "images": 224
+ },
+ "p45": {
+  "vitesse": 0.7093,
+  "images": 255
+ },
+ "p50": {
+  "vitesse": 0.6694,
+  "images": 356
+ },
+ "p55": {
+  "vitesse": 0.6,
+  "images": 301
+ },
+ "p72": {
+  "vitesse": 0.7262,
+  "images": 249
+ },
+ "p79": {
+  "vitesse": 0.7957,
+  "images": 227
+ },
+ "p83": {
+  "vitesse": 0.612,
+  "images": 296
+ },
+ "p85": {
+  "vitesse": 1.0,
+  "images": 181
+ }
+}

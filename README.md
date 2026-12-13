@@ -26,7 +26,7 @@ Vidéos YouTube d'histoires d'horreur racontées en voix off (format « thread �
 93 plans, chacun calé sur le mot de la voix off qui l'ouvre (`plans/chalet.py` → `plans/chalet.json`) :
 
 - **74 images IA** (ElevenLabs, 1376×768), animées dans Remotion : zoom et glissement lents, grain, vignette, vacillement à la bougie.
-- **11 clips vidéo IA** (LTX 2, 6 ou 8 s, 1080p) pour les moments forts : p03, p04, p10, p42, p45, p50, p55, p72, p79, p83, p85. Un clip est ralenti (jusqu'à 0,6×) pour remplir son plan.
+- **11 clips vidéo IA** (LTX 2, 6 ou 8 s, 1080p) pour les moments forts : p03, p04, p10, p42, p45, p50, p55, p72, p79, p83, p85. Chaque clip est ralenti (jusqu'à 0,6×) pour remplir son plan, à l'avance par `outils/preparer_clips.py` : ffmpeg invente les images intermédiaires pour un clip fluide à 30 i/s (`public/chalet/lent/`, vitesses dans `plans/chalet-vitesses.json`).
 - **8 reprises** d'un plan déjà vu : p26 (p24), p36 (p34), p52 (p51), p58 (p17), p76 (p74), p82 (p81), p91 (p86), p93 (le clip p10).
 - Les sous-titres sont tirés de `voiceover.captions.json` : 4 mots au plus, coupés à la fin des phrases, le mot prononcé en rouge.
 
@@ -43,6 +43,12 @@ bash outils/telecharger_plans.sh   # → public/chalet/*.jpg et *.mp4
 Après expiration, les fichiers restent dans le flow ElevenLabs du projet (voir `chalet-elevenlabs.tsv`) : on peut les y télécharger à la main avec le même nom (`p25.jpg`…).
 
 ### Voir et rendre la vidéo
+
+Les clips ralentis sont déjà dans le dépôt. Après un changement de plans ou de clips, les refaire (une dizaine de minutes ; effacer d'abord ceux à refaire dans `public/chalet/lent/`) :
+
+```bash
+python3 outils/preparer_clips.py chalet
+```
 
 ```bash
 npm install
