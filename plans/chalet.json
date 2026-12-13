@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "p01",
+  "ancre": "Dimanche matin, neuf heures",
+  "debutMs": 0,
+  "type": "image",
+  "persos": [],
+  "prompt": "Small French mountain village gendarmerie building in the morning, snow on the roofs, a blue police car parked outside, empty street. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p01.jpg",
+  "finMs": 4880
+ },
+ {
+  "id": "p02",
+  "ancre": "Au bout du fil",
+  "debutMs": 4880,
+  "type": "image",
+  "persos": [],
+  "prompt": "Inside a small gendarmerie office, a French gendarme in uniform at a desk holding a landline phone to his ear, frozen, worried face, seen from the side. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p02.jpg",
+  "finMs": 12384
+ },
+ {
+  "id": "p03",
+  "ancre": "« Ils sont tous morts",
+  "debutMs": 12384,
+  "type": "clip",
+  "persos": [],
+  "prompt": "Slow push-in towards an isolated dark wooden chalet at the edge of a snowy pine forest at dawn, fog, absolute stillness, ominous. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p03.mp4",
+  "finMs": 16720
+ },
+ {
+  "id": "p04",
+  "ancre": "Vendredi soir, 22 heures",
+  "debutMs": 16720,
+  "type": "clip",
+  "persos": [],
+  "prompt": "A car driving up a narrow snowy mountain road at night between tall dark pine trees, headlights cutting through heavy falling snow, seen from behind. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p04.mp4",
+  "finMs": 26040
+ },
+ {
+  "id": "p05",
+  "ancre": "Au volant, Hugo",
+  "debutMs": 26040,
+  "type": "image",
+  "persos": [
+   "hugo",
+   "camille"
+  ],
+  "prompt": "Inside a car at night, front seats seen from the back seat: Hugo driving, Camille in the passenger seat, dashboard glow, snow on the windshield. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p05.jpg",
+  "finMs": 30520
+ },
+ {
+  "id": "p06",
+  "ancre": "À l'arrière, Julien",
+  "debutMs": 30520,
+  "type": "image",
+  "persos": [
+   "julien",
+   "lea"
+  ],
+  "prompt": "Inside a car at night, back seat: Julien and Léa laughing together, faces lit by the dashboard glow. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p06.jpg",
+  "finMs": 35720
+ },
+ {
+  "id": "p07",
+  "ancre": "Ce week-end, c'est Hugo",
+  "debutMs": 35720,
+  "type": "image",
+  "persos": [
+   "hugo"
+  ],
+  "prompt": "Close-up of Hugo driving at night, a soft sad smile, thinking of his late father, reflections of snow on the window. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p07.jpg",
+  "finMs": 42680
+ },
+ {
+  "id": "p08",
+  "ancre": "et ce chalet",
+  "debutMs": 42680,
+  "type": "image",
+  "persos": [],
+  "prompt": "An old isolated two-storey dark wooden chalet high in a snowy mountain valley at night, shutters, no lights around. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p08.jpg",
+  "finMs": 51200
+ },
+ {
+  "id": "p09",
+  "ancre": "Pas de voisins",
+  "debutMs": 51200,
+  "type": "image",
+  "persos": [],
+  "prompt": "Very wide shot of a deep snowy mountain valley at night, endless black pine forests, no lights anywhere, tiny road. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p09.jpg",
+  "finMs": 55040
+ },
+ {
+  "id": "p10",
+  "ancre": "Dans le rétroviseur",
+  "debutMs": 55040,
+  "type": "clip",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Close-up of a car rear-view mirror at night reflecting Camille's face: she looks out at the dark, then slowly smiles, calm, almost tender, unsettling. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p10.mp4",
+  "finMs": 68720
+ },
+ {
+  "id": "p11",
+  "ancre": "La route s'arrête",
+  "debutMs": 68720,
+  "type": "image",
+  "persos": [
+   "hugo",
+   "camille",
+   "julien",
+   "lea"
+  ],
+  "prompt": "Four friends walking in a line through deep snow between pine trees at night, carrying bags, flashlight beams, a parked car behind them. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p11.jpg",
+  "finMs": 75080
+ },
+ {
+  "id": "p12",
+  "ancre": "Le chalet apparaît",
+  "debutMs": 75080,
+  "type": "image",
+  "persos": [],
+  "prompt": "A large dark wooden chalet suddenly appearing between snowy pine trees at night, one shutter banging in the wind. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p12.jpg",
+  "finMs": 82120
+ },
+ {
+  "id": "p13",
+  "ancre": "Hugo allume le poêle",
+  "debutMs": 82120,
+  "type": "image",
+  "persos": [
+   "julien"
+  ],
+  "prompt": "Cozy chalet living room, a cast-iron wood stove freshly lit, Julien popping a champagne cork, foam spraying, laughter. Cinematic film still, psychological thriller, warm firelight inside a dark wooden chalet, deep shadows, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p13.jpg",
+  "finMs": 85600
+ },
+ {
+  "id": "p14",
+  "ancre": "La soirée est parfaite",
+  "debutMs": 85600,
+  "type": "image",
+  "persos": [
+   "hugo",
+   "camille",
+   "julien",
+   "lea"
+  ],
+  "prompt": "Four friends around a wooden table with a raclette grill, melted cheese, wine glasses, laughing, warm cozy evening. Cinematic film still, psychological thriller, warm firelight inside a dark wooden chalet, deep shadows, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p14.jpg",
+  "finMs": 93560
+ },
+ {
+  "id": "p15",
+  "ancre": "Hugo parle de son père",
+  "debutMs": 93560,
+  "type": "image",
+  "persos": [
+   "hugo"
+  ],
+  "prompt": "Hugo standing at the dinner table raising his glass for a toast, emotional smile, friends blurred around him. Cinematic film still, psychological thriller, warm firelight inside a dark wooden chalet, deep shadows, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p15.jpg",
+  "finMs": 98907
+ },
+ {
+  "id": "p16",
+  "ancre": "Camille, elle, lève",
+  "debutMs": 98907,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Close-up of Camille raising her wine glass, looking straight ahead with a strange calm look, firelight on half of her face. Cinematic film still, psychological thriller, warm firelight inside a dark wooden chalet, deep shadows, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p16.jpg",
+  "finMs": 103800
+ },
+ {
+  "id": "p17",
+  "ancre": "Tout le monde rit",
+  "debutMs": 103800,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille crouching alone in a dark chalet entrance hall next to a telephone wall socket, the lit living room with laughing friends blurred far behind her. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p17.jpg",
+  "finMs": 113280
+ },
+ {
+  "id": "p18",
+  "ancre": "Vers deux heures",
+  "debutMs": 113280,
+  "type": "image",
+  "persos": [],
+  "prompt": "Dark narrow wooden upstairs corridor in a chalet at night, two closed bedroom doors at the end, moonlight from a small window. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p18.jpg",
+  "finMs": 117520
+ },
+ {
+  "id": "p19",
+  "ancre": "À trois heures quarante",
+  "debutMs": 117520,
+  "type": "image",
+  "persos": [
+   "lea"
+  ],
+  "prompt": "Léa waking up in a dark bedroom at night, propped on one elbow, looking at the empty side of the bed, moonlight. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p19.jpg",
+  "finMs": 124800
+ },
+ {
+  "id": "p20",
+  "ancre": "Puis elle entend",
+  "debutMs": 124800,
+  "type": "image",
+  "persos": [],
+  "prompt": "View from the top of a wooden staircase down to a chalet front door slowly closing in the dark, a thin line of cold moonlight. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p20.jpg",
+  "finMs": 131040
+ },
+ {
+  "id": "p21",
+  "ancre": "Ensuite, plus rien",
+  "debutMs": 131040,
+  "type": "image",
+  "persos": [],
+  "prompt": "Exterior of the chalet at night, wind blowing powder snow across the empty clearing, pine trees bending, no one in sight. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p21.jpg",
+  "finMs": 136240
+ },
+ {
+  "id": "p22",
+  "ancre": "Au matin, Julien",
+  "debutMs": 136240,
+  "type": "image",
+  "persos": [
+   "hugo",
+   "camille",
+   "lea"
+  ],
+  "prompt": "Grey morning, Hugo, Camille and Léa searching around the chalet in the snow, calling out, a woodshed door open. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p22.jpg",
+  "finMs": 142080
+ },
+ {
+  "id": "p23",
+  "ancre": "Ce sont les traces",
+  "debutMs": 142080,
+  "type": "image",
+  "persos": [],
+  "prompt": "Close-up of a single line of fresh footprints in deep snow leading from the chalet door towards the dark edge of a pine forest. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p23.jpg",
+  "finMs": 148320
+ },
+ {
+  "id": "p24",
+  "ancre": "Au bout des pas",
+  "debutMs": 148320,
+  "type": "image",
+  "persos": [],
+  "prompt": "Slow tracking shot following footprints in the snow to the edge of the forest, revealing a man in a yellow hoodie lying on his back in the snow, still, a dark red stain in the snow near his head, seen from a distance, not graphic. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p24.jpg",
+  "finMs": 156960
+ },
+ {
+  "id": "p25",
+  "ancre": "Léa hurle",
+  "debutMs": 156960,
+  "type": "image",
+  "persos": [
+   "lea",
+   "hugo",
+   "camille"
+  ],
+  "prompt": "Léa screaming in despair in the snow, Hugo on his knees behind her, Camille holding Léa in her arms and stroking her hair, grey morning. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p25.jpg",
+  "finMs": 165080
+ },
+ {
+  "id": "p26",
+  "ancre": "Hugo, lui, remarque",
+  "debutMs": 165080,
+  "type": "image",
+  "persos": [
+   "hugo"
+  ],
+  "prompt": "Close-up of large deep boot prints in the snow next to smaller ones, coming out of the forest and going back into it, Hugo's worried face out of focus above. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p26.jpg",
+  "finMs": 175720
+ },
+ {
+  "id": "p27",
+  "ancre": "Quelqu'un attendait Julien",
+  "debutMs": 175720,
+  "type": "image",
+  "persos": [],
+  "prompt": "Slow push-in into a dark dense snowy pine forest, mist between the trunks, a feeling that someone is watching from inside, nothing moves. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p27.jpg",
+  "finMs": 180960
+ },
+ {
+  "id": "p28",
+  "ancre": "Il faut prévenir",
+  "debutMs": 180960,
+  "type": "image",
+  "persos": [],
+  "prompt": "Close-up of a hand holding a smartphone with no signal in a chalet, cold daylight from the window, blurred background. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p28.jpg",
+  "finMs": 185080
+ },
+ {
+  "id": "p29",
+  "ancre": "Hugo décroche le téléphone",
+  "debutMs": 185080,
+  "type": "image",
+  "persos": [
+   "hugo"
+  ],
+  "prompt": "Hugo crouching by the wall holding a landline phone cord that has been cleanly cut at the socket, shocked face. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p29.jpg",
+  "finMs": 193200
+ },
+ {
+  "id": "p30",
+  "ancre": "Alors Hugo décide",
+  "debutMs": 193200,
+  "type": "image",
+  "persos": [
+   "hugo",
+   "camille"
+  ],
+  "prompt": "At the chalet front door, Hugo in his navy jacket kissing Camille on the forehead before leaving, snow outside. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p30.jpg",
+  "finMs": 203147
+ },
+ {
+  "id": "p31",
+  "ancre": "La porte se referme",
+  "debutMs": 203147,
+  "type": "image",
+  "persos": [
+   "hugo"
+  ],
+  "prompt": "Seen through a frosted chalet window, Hugo walking away alone into the snowy forest path, getting smaller. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p31.jpg",
+  "finMs": 206288
+ },
+ {
+  "id": "p32",
+  "ancre": "Une heure passe",
+  "debutMs": 206288,
+  "type": "image",
+  "persos": [],
+  "prompt": "An old wall clock in a dim chalet living room, the wood stove dying down, grey light, time passing. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p32.jpg",
+  "finMs": 208480
+ },
+ {
+  "id": "p33",
+  "ancre": "Dehors, la neige recommence",
+  "debutMs": 208480,
+  "type": "image",
+  "persos": [],
+  "prompt": "A blizzard seen through a chalet window, heavy snow erasing all paths and tracks, the forest disappearing in white. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p33.jpg",
+  "finMs": 217400
+ },
+ {
+  "id": "p34",
+  "ancre": "Camille fait les cent pas",
+  "debutMs": 217400,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille pacing nervously in the chalet living room, then zipping up her dark red parka, determined. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p34.jpg",
+  "finMs": 225180
+ },
+ {
+  "id": "p35",
+  "ancre": "Léa reste seule",
+  "debutMs": 225180,
+  "type": "image",
+  "persos": [
+   "lea"
+  ],
+  "prompt": "Léa alone sitting on a sofa in the big silent dark chalet, hugging her knees, staring at the front door. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p35.jpg",
+  "finMs": 232840
+ },
+ {
+  "id": "p36",
+  "ancre": "Quand Camille revient",
+  "debutMs": 232840,
+  "type": "reprise:Camille fait les cent pas",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille standing in the open doorway covered in snow, very pale, trembling, eyes wide, dusk light behind her. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "source": "p34",
+  "media": "chalet/p34.jpg",
+  "finMs": 238280
+ },
+ {
+  "id": "p37",
+  "ancre": "Hugo est mort",
+  "debutMs": 238280,
+  "type": "image",
+  "persos": [],
+  "prompt": "At dusk in a snowy parking area, a man in a navy jacket lying face down in the snow next to a parked car, seen from far away, snow falling, not graphic. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p37.jpg",
+  "finMs": 244693
+ },
+ {
+  "id": "p38",
+  "ancre": "Elles sont deux",
+  "debutMs": 244693,
+  "type": "image",
+  "persos": [
+   "lea",
+   "camille"
+  ],
+  "prompt": "Léa and Camille standing side by side at a chalet window at dusk, the forest turning black outside. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p38.jpg",
+  "finMs": 249286
+ },
+ {
+  "id": "p39",
+  "ancre": "À cinq heures, il fait",
+  "debutMs": 249286,
+  "type": "image",
+  "persos": [
+   "lea",
+   "camille"
+  ],
+  "prompt": "Two women pushing a heavy wooden dresser against a bedroom door in a dark chalet room at night, lit by a single lamp. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p39.jpg",
+  "finMs": 255726
+ },
+ {
+  "id": "p40",
+  "ancre": "Léa garde à la main",
+  "debutMs": 255726,
+  "type": "image",
+  "persos": [
+   "lea",
+   "camille"
+  ],
+  "prompt": "Léa sitting on the bed gripping an iron fire poker, Camille curled up under a blanket beside her, a single candle. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p40.jpg",
+  "finMs": 261606
+ },
+ {
+  "id": "p41",
+  "ancre": "Les heures passent",
+  "debutMs": 261606,
+  "type": "image",
+  "persos": [],
+  "prompt": "A frosted bedroom window at night, moonlight, the candle flame perfectly still, oppressive silence. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p41.jpg",
+  "finMs": 266966
+ },
+ {
+  "id": "p42",
+  "ancre": "À vingt-trois heures",
+  "debutMs": 266966,
+  "type": "clip",
+  "persos": [],
+  "prompt": "Extreme close-up of a key slowly turning in the lock of a dark wooden front door from outside, the lock clicking open, darkness. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p42.mp4",
+  "finMs": 274126
+ },
+ {
+  "id": "p43",
+  "ancre": "Puis des pas",
+  "debutMs": 274126,
+  "type": "image",
+  "persos": [],
+  "prompt": "Low angle on heavy snowy black boots stepping slowly on the wooden floor of a dark chalet living room, melting snow. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p43.jpg",
+  "finMs": 278326
+ },
+ {
+  "id": "p44",
+  "ancre": "Les pas traversent",
+  "debutMs": 278326,
+  "type": "image",
+  "persos": [],
+  "prompt": "Bottom of a dark wooden staircase, the shadow of a tall man stretching up the steps. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p44.jpg",
+  "finMs": 281646
+ },
+ {
+  "id": "p45",
+  "ancre": "Et ils montent",
+  "debutMs": 281646,
+  "type": "clip",
+  "persos": [],
+  "prompt": "Slow point of view shot climbing a dark wooden staircase step by step toward an upstairs corridor, creaking wood, darkness. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p45.mp4",
+  "finMs": 289846
+ },
+ {
+  "id": "p46",
+  "ancre": "Les pas s'arrêtent devant",
+  "debutMs": 289846,
+  "type": "image",
+  "persos": [],
+  "prompt": "From inside a dark bedroom, the thin line of light under the door interrupted by the shadow of two feet standing behind it. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p46.jpg",
+  "finMs": 292486
+ },
+ {
+  "id": "p47",
+  "ancre": "Trois petits coups",
+  "debutMs": 292486,
+  "type": "image",
+  "persos": [],
+  "prompt": "Close-up of a man's knuckles gently knocking on an old wooden door in the dark. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p47.jpg",
+  "finMs": 295873
+ },
+ {
+  "id": "p48",
+  "ancre": "« Qui est là",
+  "debutMs": 295873,
+  "type": "image",
+  "persos": [
+   "lea"
+  ],
+  "prompt": "Extreme close-up of Léa's terrified face whispering, candlelight, tears in her eyes. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p48.jpg",
+  "finMs": 297926
+ },
+ {
+  "id": "p49",
+  "ancre": "Personne ne répond",
+  "debutMs": 297926,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille sitting motionless behind Léa in the dark bedroom, half of her face in shadow, expressionless. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p49.jpg",
+  "finMs": 301446
+ },
+ {
+  "id": "p50",
+  "ancre": "La porte pousse",
+  "debutMs": 301446,
+  "type": "clip",
+  "persos": [
+   "maxime"
+  ],
+  "prompt": "A bedroom door slowly forced open, a wooden dresser sliding on the floor, a tall man in a black parka with snow on his shoulders appearing in the doorway, a hunting knife in his hand, backlit silhouette. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p50.mp4",
+  "finMs": 313046
+ },
+ {
+  "id": "p51",
+  "ancre": "Léa lève le tisonnier",
+  "debutMs": 313046,
+  "type": "image",
+  "persos": [
+   "lea"
+  ],
+  "prompt": "Léa raising an iron fire poker to defend herself, and a woman's hand grabbing her wrist from behind. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p51.jpg",
+  "finMs": 319086
+ },
+ {
+  "id": "p52",
+  "ancre": "La main de Camille",
+  "debutMs": 319086,
+  "type": "reprise:Léa lève le tisonnier",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Close-up of Camille's hand tightly gripping Léa's wrist in the candlelight. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "source": "p51",
+  "media": "chalet/p51.jpg",
+  "finMs": 320286
+ },
+ {
+  "id": "p53",
+  "ancre": "Léa se retourne",
+  "debutMs": 320286,
+  "type": "image",
+  "persos": [
+   "lea"
+  ],
+  "prompt": "Léa turning her head back, face frozen in disbelief and betrayal, candlelight. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p53.jpg",
+  "finMs": 325446
+ },
+ {
+  "id": "p54",
+  "ancre": "Dans la chambre, il n'y a plus",
+  "debutMs": 325446,
+  "type": "image",
+  "persos": [],
+  "prompt": "A dark bedroom after the silence, an overturned candle smoking on the floor, a blanket, moonlight, no body visible. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p54.jpg",
+  "finMs": 327646
+ },
+ {
+  "id": "p55",
+  "ancre": "Et puis Camille se met à rire",
+  "debutMs": 327646,
+  "type": "clip",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille sitting on a bed in a dark candlelit bedroom, she throws off her blanket and starts laughing, a light relieved laugh, unsettling. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p55.mp4",
+  "finMs": 337746
+ },
+ {
+  "id": "p56",
+  "ancre": "« T'en as mis",
+  "debutMs": 337746,
+  "type": "image",
+  "persos": [
+   "camille",
+   "maxime"
+  ],
+  "prompt": "Camille throwing herself into the arms of a tall bald bearded man in a black parka, in a dark candlelit room, embracing. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p56.jpg",
+  "finMs": 339259
+ },
+ {
+  "id": "p57",
+  "ancre": "Il s'appelle Maxime",
+  "debutMs": 339259,
+  "type": "image",
+  "persos": [
+   "maxime"
+  ],
+  "prompt": "Portrait of Maxime in the dark, a faint cold smile, candlelight, snow melting on his black parka. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p57.jpg",
+  "finMs": 346606
+ },
+ {
+  "id": "p58",
+  "ancre": "Le fil du téléphone",
+  "debutMs": 346606,
+  "type": "reprise:Tout le monde rit",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Flashback: Camille kneeling in a dark entrance hall cutting a telephone cord with small scissors, laughter from another room. Cinematic flashback film still, cold desaturated blue tint, heavy grain, slight blur at the edges, 35mm, photorealistic, 16:9, no text, no watermark.",
+  "source": "p17",
+  "media": "chalet/p17.jpg",
+  "finMs": 350966
+ },
+ {
+  "id": "p59",
+  "ancre": "Julien, à trois heures",
+  "debutMs": 350966,
+  "type": "image",
+  "persos": [
+   "julien"
+  ],
+  "prompt": "Flashback: Julien at night in a dark bedroom reading a message on his phone, the screen lighting his glasses, then getting up quietly. Cinematic flashback film still, cold desaturated blue tint, heavy grain, slight blur at the edges, 35mm, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p59.jpg",
+  "finMs": 357606
+ },
+ {
+  "id": "p60",
+  "ancre": "Maxime l'attendait",
+  "debutMs": 357606,
+  "type": "image",
+  "persos": [
+   "maxime"
+  ],
+  "prompt": "Flashback: Maxime waiting motionless at the edge of a snowy pine forest at night, almost invisible. Cinematic flashback film still, cold desaturated blue tint, heavy grain, slight blur at the edges, 35mm, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p60.jpg",
+  "finMs": 359526
+ },
+ {
+  "id": "p61",
+  "ancre": "Hugo, c'est Maxime",
+  "debutMs": 359526,
+  "type": "image",
+  "persos": [
+   "maxime"
+  ],
+  "prompt": "Flashback: Maxime crouching behind a parked car in a snowy parking area, waiting. Cinematic flashback film still, cold desaturated blue tint, heavy grain, slight blur at the edges, 35mm, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p61.jpg",
+  "finMs": 362326
+ },
+ {
+  "id": "p62",
+  "ancre": "Et quand Camille est",
+  "debutMs": 362326,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Flashback: a woman's hand taking car keys from the pocket of a navy jacket lying in the snow. Cinematic flashback film still, cold desaturated blue tint, heavy grain, slight blur at the edges, 35mm, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p62.jpg",
+  "finMs": 368726
+ },
+ {
+  "id": "p63",
+  "ancre": "Et tout ça, pour quoi",
+  "debutMs": 368726,
+  "type": "image",
+  "persos": [],
+  "prompt": "Close-up of life insurance contract papers and a fountain pen on a wooden table, a signature, lamp light, no readable text. Cinematic film still, psychological thriller, warm firelight inside a dark wooden chalet, deep shadows, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p63.jpg",
+  "finMs": 379286
+ },
+ {
+  "id": "p64",
+  "ancre": "Si Hugo meurt seul",
+  "debutMs": 379286,
+  "type": "image",
+  "persos": [],
+  "prompt": "Two detectives in an office looking at a board with photos, one photo of a young dark-haired woman circled, cold light. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p64.jpg",
+  "finMs": 387606
+ },
+ {
+  "id": "p65",
+  "ancre": "Mais si quatre personnes",
+  "debutMs": 387606,
+  "type": "image",
+  "persos": [],
+  "prompt": "Aerial view of a lost snowy valley with a tiny chalet and the blue flashing lights of police cars, grey daylight. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p65.jpg",
+  "finMs": 395206
+ },
+ {
+  "id": "p66",
+  "ancre": "Julien et Léa ne sont pas",
+  "debutMs": 395206,
+  "type": "image",
+  "persos": [
+   "julien",
+   "lea"
+  ],
+  "prompt": "A framed photo of Julien and Léa smiling, standing on a wooden shelf in the chalet, the glass cracked. Cinematic film still, psychological thriller, warm firelight inside a dark wooden chalet, deep shadows, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p66.jpg",
+  "finMs": 400006
+ },
+ {
+  "id": "p67",
+  "ancre": "Maxime, lui, croit",
+  "debutMs": 400006,
+  "type": "image",
+  "persos": [
+   "maxime"
+  ],
+  "prompt": "Maxime lying in bed at night with his arms behind his head, smiling, dreaming of the future. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p67.jpg",
+  "finMs": 405126
+ },
+ {
+  "id": "p68",
+  "ancre": "Cette nuit-là",
+  "debutMs": 405126,
+  "type": "image",
+  "persos": [
+   "camille",
+   "maxime"
+  ],
+  "prompt": "Camille and Maxime in a bed in a dark chalet bedroom, he sleeps, she lies awake staring at the ceiling, moonlight. Cinematic film still, dark psychological thriller, cold blue-grey winter night palette, low-key moody lighting, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p68.jpg",
+  "finMs": 411845
+ },
+ {
+  "id": "p69",
+  "ancre": "Dimanche, six heures",
+  "debutMs": 411845,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Blue dawn light through a bedroom window, Camille sitting up in bed, wide awake. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p69.jpg",
+  "finMs": 415765
+ },
+ {
+  "id": "p70",
+  "ancre": "Maxime dort encore",
+  "debutMs": 415765,
+  "type": "image",
+  "persos": [
+   "camille",
+   "maxime"
+  ],
+  "prompt": "Camille looking for a long time at Maxime sleeping beside her, cold dawn light, unreadable face. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p70.jpg",
+  "finMs": 424005
+ },
+ {
+  "id": "p71",
+  "ancre": "Elle descend",
+  "debutMs": 424005,
+  "type": "image",
+  "persos": [],
+  "prompt": "Chalet kitchen at dawn, a coffee pot steaming on the stove, an iron fire poker leaning against the counter. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p71.jpg",
+  "finMs": 429045
+ },
+ {
+  "id": "p72",
+  "ancre": "Quand Maxime descend",
+  "debutMs": 429045,
+  "type": "clip",
+  "persos": [
+   "maxime",
+   "camille"
+  ],
+  "prompt": "Maxime walking down a wooden staircase yawning in the dawn light, and at the bottom of the stairs Camille waiting in the shadow, holding an iron fire poker behind her back. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p72.mp4",
+  "finMs": 437045
+ },
+ {
+  "id": "p73",
+  "ancre": "Camille le regarde",
+  "debutMs": 437045,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille standing still at the foot of the stairs, the fire poker hanging from her hand, looking down calmly, dawn light. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p73.jpg",
+  "finMs": 446725
+ },
+ {
+  "id": "p74",
+  "ancre": "Et puis, pour un massacre",
+  "debutMs": 446725,
+  "type": "image",
+  "persos": [],
+  "prompt": "A man's hand lying on a wooden floor at the foot of a staircase, a hunting knife next to it, dawn light, not graphic. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p74.jpg",
+  "finMs": 457765
+ },
+ {
+  "id": "p75",
+  "ancre": "Puis elle se met au travail",
+  "debutMs": 457765,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Close-up of Camille pulling on yellow rubber dishwashing gloves, calm and methodical. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p75.jpg",
+  "finMs": 460725
+ },
+ {
+  "id": "p76",
+  "ancre": "Elle remet le couteau",
+  "debutMs": 460725,
+  "type": "reprise:Et puis, pour un massacre",
+  "persos": [],
+  "prompt": "Close-up of hands in yellow rubber gloves placing a hunting knife into a man's limp hand on a wooden floor. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "source": "p74",
+  "media": "chalet/p74.jpg",
+  "finMs": 465765
+ },
+ {
+  "id": "p77",
+  "ancre": "Elle jette dans le poêle",
+  "debutMs": 465765,
+  "type": "image",
+  "persos": [],
+  "prompt": "A pyjama and a small mobile phone burning inside an open cast-iron wood stove, flames. Cinematic film still, psychological thriller, warm firelight inside a dark wooden chalet, deep shadows, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p77.jpg",
+  "finMs": 473605
+ },
+ {
+  "id": "p78",
+  "ancre": "Sur son propre portable",
+  "debutMs": 473605,
+  "type": "image",
+  "persos": [],
+  "prompt": "Close-up of a gloved thumb deleting a message on a smartphone, a second phone on the table, no readable text. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p78.jpg",
+  "finMs": 478605
+ },
+ {
+  "id": "p79",
+  "ancre": "Elle sort, fait le tour",
+  "debutMs": 478605,
+  "type": "clip",
+  "persos": [],
+  "prompt": "A kitchen window of a wooden chalet shattering from outside, struck by an iron poker, glass flying inward in slow motion. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p79.mp4",
+  "finMs": 485885
+ },
+ {
+  "id": "p80",
+  "ancre": "Elle glisse les clés",
+  "debutMs": 485885,
+  "type": "image",
+  "persos": [],
+  "prompt": "Close-up of gloved hands sliding car keys into the pocket of a black parka, then taking them back. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p80.jpg",
+  "finMs": 492565
+ },
+ {
+  "id": "p81",
+  "ancre": "Il reste un dernier détail",
+  "debutMs": 492565,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille in front of a bathroom mirror, torn sweater, a small trickle of blood on her forehead, tousled hair, cold determined look. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p81.jpg",
+  "finMs": 506165
+ },
+ {
+  "id": "p82",
+  "ancre": "Maintenant, elle a l'air",
+  "debutMs": 506165,
+  "type": "reprise:Il reste un dernier détail",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille looking like a terrified survivor, messy hair, bruised forehead, torn sweater, staring into the camera. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "source": "p81",
+  "media": "chalet/p81.jpg",
+  "finMs": 508965
+ },
+ {
+  "id": "p83",
+  "ancre": "Dehors, la tempête",
+  "debutMs": 508965,
+  "type": "clip",
+  "persos": [],
+  "prompt": "The snowy mountain valley after the storm, bright sun, perfect blue sky, glittering snow, total calm, slow pan. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p83.mp4",
+  "finMs": 518525
+ },
+ {
+  "id": "p84",
+  "ancre": "Camille marche jusqu'au",
+  "debutMs": 518525,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille walking in bright sunshine past a snow-covered shape lying next to a car, not looking at it. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p84.jpg",
+  "finMs": 522565
+ },
+ {
+  "id": "p85",
+  "ancre": "Elle démarre la voiture",
+  "debutMs": 522565,
+  "type": "clip",
+  "persos": [],
+  "prompt": "A car driving down a winding sunny mountain road with hairpin turns, snow on the sides, seen from above. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p85.mp4",
+  "finMs": 528165
+ },
+ {
+  "id": "p86",
+  "ancre": "Au premier virage",
+  "debutMs": 528165,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille parked on a sunny mountain bend, looking at herself in the rear-view mirror while messing up her hair. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p86.jpg",
+  "finMs": 537445
+ },
+ {
+  "id": "p87",
+  "ancre": "Puis elle compose",
+  "debutMs": 537445,
+  "type": "image",
+  "persos": [],
+  "prompt": "Close-up of a finger dialing on a smartphone screen inside a car, sunlight, no readable text. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p87.jpg",
+  "finMs": 539472
+ },
+ {
+  "id": "p88",
+  "ancre": "« Allô",
+  "debutMs": 539472,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille in the driver's seat on the phone, crying and panicking, in bright sunlight. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p88.jpg",
+  "finMs": 546725
+ },
+ {
+  "id": "p89",
+  "ancre": "Le gendarme lui dit",
+  "debutMs": 546725,
+  "type": "image",
+  "persos": [],
+  "prompt": "The French gendarme in his office on the phone, reassuring, writing notes. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p89.jpg",
+  "finMs": 551125
+ },
+ {
+  "id": "p90",
+  "ancre": "Elle raccroche",
+  "debutMs": 551125,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille lowering her phone in the car, tears stopping instantly, face becoming completely calm. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p90.jpg",
+  "finMs": 555045
+ },
+ {
+  "id": "p91",
+  "ancre": "Camille relève la tête",
+  "debutMs": 555045,
+  "type": "reprise:Au premier virage",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Camille slowly raising her head toward the car rear-view mirror, sunlight on the snowy mountains behind. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "source": "p86",
+  "media": "chalet/p86.jpg",
+  "finMs": 564965
+ },
+ {
+  "id": "p92",
+  "ancre": "Et dans le rétroviseur",
+  "debutMs": 564965,
+  "type": "image",
+  "persos": [
+   "camille"
+  ],
+  "prompt": "Close-up of a car rear-view mirror in bright sunlight reflecting Camille's calm, almost tender smile. Cinematic film still, eerie calm, bright winter sunshine, blue sky, glittering snow, slightly desaturated, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
+  "media": "chalet/p92.jpg",
+  "finMs": 570005
+ },
+ {
+  "id": "p93",
+  "ancre": "Le même que vendredi",
+  "debutMs": 570005,
+  "type": "reprise:Dans le rétroviseur",
+  "persos": [],
+  "prompt": "",
+  "source": "p10",
+  "media": "chalet/p10.mp4",
+  "finMs": 576305
+ }
+]
