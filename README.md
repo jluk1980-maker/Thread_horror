@@ -25,9 +25,9 @@ Vidéos YouTube d'histoires d'horreur racontées en voix off (format « thread �
 
 93 plans, chacun calé sur le mot de la voix off qui l'ouvre (`plans/chalet.py` → `plans/chalet.json`) :
 
-- **75 images IA** (ElevenLabs, 1376×768), animées dans Remotion : zoom et glissement lents, grain, vignette, vacillement à la bougie.
+- **74 images IA** (ElevenLabs, 1376×768), animées dans Remotion : zoom et glissement lents, grain, vignette, vacillement à la bougie.
 - **11 clips vidéo IA** (LTX 2, 6 ou 8 s, 1080p) pour les moments forts : p03, p04, p10, p42, p45, p50, p55, p72, p79, p83, p85. Un clip est ralenti (jusqu'à 0,6×) pour remplir son plan.
-- **7 reprises** d'un plan déjà vu : p36 (p34), p52 (p51), p58 (p17), p76 (p74), p82 (p81), p91 (p86), p93 (le clip p10).
+- **8 reprises** d'un plan déjà vu : p26 (p24), p36 (p34), p52 (p51), p58 (p17), p76 (p74), p82 (p81), p91 (p86), p93 (le clip p10).
 - Les sous-titres sont tirés de `voiceover.captions.json` : 4 mots au plus, coupés à la fin des phrases, le mot prononcé en rouge.
 
 `plans/chalet-elevenlabs.tsv` liste chaque génération (nœud, session, crédits). Les lignes `-bloque` sont des générations refusées par la modération d'ElevenLabs, remplacées par une autre image ou une reprise.

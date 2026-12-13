@@ -291,12 +291,13 @@
   "id": "p26",
   "ancre": "Hugo, lui, remarque",
   "debutMs": 165080,
-  "type": "image",
+  "type": "reprise:Au bout des pas",
   "persos": [
    "hugo"
   ],
   "prompt": "Close-up of large deep boot prints in the snow next to smaller ones, coming out of the forest and going back into it, Hugo's worried face out of focus above. Cinematic film still, psychological thriller, overcast cold daylight, desaturated winter palette, soft film grain, 35mm lens, photorealistic, 16:9, no text, no watermark.",
-  "media": "chalet/p26.jpg",
+  "source": "p24",
+  "media": "chalet/p24.jpg",
   "finMs": 175720
  },
  {

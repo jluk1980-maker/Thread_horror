@@ -83,7 +83,7 @@ PLANS = [
      "Slow tracking shot following footprints in the snow to the edge of the forest, revealing a man in a yellow hoodie lying on his back in the snow, still, a dark red stain in the snow near his head, seen from a distance, not graphic."),
     ("Léa hurle", "image", ["lea", "hugo", "camille"], STYLE_JOUR,
      "Léa screaming in despair in the snow, Hugo on his knees behind her, Camille holding Léa in her arms and stroking her hair, grey morning."),
-    ("Hugo, lui, remarque", "image", ["hugo"], STYLE_JOUR,
+    ("Hugo, lui, remarque", "reprise:Au bout des pas", ["hugo"], STYLE_JOUR,
      "Close-up of large deep boot prints in the snow next to smaller ones, coming out of the forest and going back into it, Hugo's worried face out of focus above."),
     ("Quelqu'un attendait Julien", "image", [], STYLE_JOUR,
      "Slow push-in into a dark dense snowy pine forest, mist between the trunks, a feeling that someone is watching from inside, nothing moves."),
